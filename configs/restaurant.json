@@ -1,0 +1,72 @@
+{
+  "name": "Namuna Restoran",
+  "mode": "restaurant",
+  "admin_chat_id": -5572791709,
+  "reminder_hours": 2,
+  "phone": "+998 90 000 00 00",
+  "address": "Samarqand, Registon ko'chasi 1",
+  "hours": "Har kuni 09:00 - 23:00",
+  "location": [
+    39.6547,
+    66.9758
+  ],
+  "items": [
+    {
+      "name": "Samarqand oshi",
+      "price": "45 000 so'm"
+    },
+    {
+      "name": "Shashlik (1 six)",
+      "price": "25 000 so'm"
+    },
+    {
+      "name": "Lag'mon",
+      "price": "35 000 so'm"
+    },
+    {
+      "name": "Choy (choynak)",
+      "price": "10 000 so'm"
+    }
+  ],
+  "texts": {
+    "ask_name": "Ismingizni yozing:",
+    "bad_name": "Iltimos, ismingizni to'g'ri yozing.",
+    "ask_phone": "Telefon raqamingizni yuboring (pastdagi tugma) yoki yozing: +998 90 123 45 67",
+    "btn_share_phone": "📱 Raqamni yuborish",
+    "bad_phone": "Raqam noto'g'ri. Masalan: +998 90 123 45 67",
+    "bad_when": "Iltimos, pastdagi tugmalardan kunni tanlang 👇",
+    "btn_yes": "✅ Tasdiqlash",
+    "btn_no": "❌ Bekor qilish",
+    "cancelled": "Bekor qilindi.",
+    "welcome": "Assalomu alaykum! {name} botiga xush kelibsiz.\nStol band qilish, menyu va manzil shu yerda.",
+    "btn_book": "🍽 Stol band qilish",
+    "btn_items": "📋 Menyu",
+    "btn_address": "📍 Manzil",
+    "items_title": "📋 Menyu",
+    "ask_choice": "Necha kishi bo'lasiz? (raqam yozing, masalan 4)",
+    "bad_choice": "1 dan 50 gacha raqam yozing.",
+    "ask_when": "Qaysi kunga? 👇",
+    "confirm": "<b>Tekshiring:</b>\n\n👤 {name}\n📱 {phone}\n👥 {choice}\n🕒 {when}",
+    "sent": "✅ <b>So'rovingiz yuborildi!</b>\nAdministrator ko'rib chiqib, <b>shu bot orqali</b> javob beradi.",
+    "admin_new": "🆕 <b>Yangi bron</b>\n\n👤 {name}\n📱 {phone}\n👥 {choice}\n🕒 {when}",
+    "accepted": "✅ <b>Broningiz tasdiqlandi!</b>\n🕒 {when}\n👥 {choice}\n\n{name} sizni kutadi. Kela olmasangiz, pastdagi tugmani bosing.",
+    "rejected": "Kechirasiz, bu vaqtga joy qolmagan:\n🕒 {when}\n\nPastdagi tugma orqali boshqa vaqtni tanlang 👇",
+    "reminder": "⏰ Eslatma: {name}da stolingiz band\n🕒 {when}\n👥 {choice}\n\nSizni kutamiz!",
+    "ask_time": "Soatni tanlang:",
+    "btn_back": "⬅️ Boshqa kun",
+    "user_cancelled": "Bron bekor qilindi. Yangi bron uchun 🍽 tugmasini bosing.",
+    "btn_admin_ok": "✅ Tasdiqlash",
+    "btn_admin_other": "🔁 Boshqa vaqt",
+    "btn_rebook": "📅 Boshqa vaqt tanlash",
+    "btn_user_cancel": "❌ Bekor qilish",
+    "btn_expired": "Bu tugma endi amal qilmaydi"
+  },
+  "booking": {
+    "open": "10:00",
+    "close": "23:00",
+    "step_minutes": 60,
+    "days_ahead": 7,
+    "min_lead_minutes": 30
+  },
+  "token_env": "BOT_TOKEN"
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Sample Restaurant",
+  "mode": "restaurant",
+  "admin_chat_id": -5572791709,
+  "reminder_hours": 2,
+  "phone": "+998 90 000 00 00",
+  "address": "1 Registan Street, Samarkand",
+  "hours": "Daily 09:00 - 23:00",
+  "location": [
+    39.6547,
+    66.9758
+  ],
+  "items": [
+    {
+      "name": "Samarkand plov",
+      "price": "45,000 UZS"
+    },
+    {
+      "name": "Shashlik (1 skewer)",
+      "price": "25,000 UZS"
+    },
+    {
+      "name": "Lagman",
+      "price": "35,000 UZS"
+    },
+    {
+      "name": "Tea (pot)",
+      "price": "10,000 UZS"
+    }
+  ],
+  "texts": {
+    "bad_name": "Please enter a valid name.",
+    "btn_share_phone": "📱 Share number",
+    "bad_phone": "Invalid number. Example: +998 90 123 45 67",
+    "bad_when": "Please pick a day with the buttons below 👇",
+    "btn_yes": "✅ Confirm",
+    "btn_no": "❌ Cancel",
+    "cancelled": "Cancelled.",
+    "btn_address": "📍 Location",
+    "ask_time": "Pick a time:",
+    "btn_back": "⬅️ Another day",
+    "btn_admin_ok": "✅ Confirm",
+    "btn_admin_other": "🔁 Other time",
+    "btn_rebook": "📅 Pick another time",
+    "btn_user_cancel": "❌ Cancel",
+    "btn_expired": "This button is no longer active",
+    "admin_mark_accepted": "✅ Confirmed",
+    "admin_mark_rejected": "🔁 Guest asked to pick another time",
+    "slot_gone": "That time is no longer available, pick another",
+    "too_many": "You already have pending requests. Please wait for our reply.",
+    "send_failed": "Sorry, a technical error. Please call us:",
+    "phone_ok": "✅ Number received",
+    "admin_already": "Already handled",
+    "admin_guest_cancelled": "<b>cancelled</b> (by guest)",
+    "welcome": "Hello! Welcome to {name}.\nBook a table, see the menu and find us here.",
+    "btn_book": "🍽 Book a table",
+    "btn_items": "📋 Menu",
+    "items_title": "📋 Menu",
+    "ask_name": "Your name:",
+    "ask_phone": "Share your phone number (button below) or type it: +998 90 123 45 67",
+    "ask_choice": "How many guests? (type a number, e.g. 4)",
+    "bad_choice": "Enter a number from 1 to 50.",
+    "people_suffix": "guests",
+    "ask_when": "Which day? 👇",
+    "confirm": "<b>Please check:</b>\n\n👤 {name}\n📱 {phone}\n👥 {choice}\n🕒 {when}",
+    "sent": "✅ <b>Request sent!</b>\nThe administrator will reply <b>right here in this chat</b>.",
+    "admin_new": "🆕 <b>New booking</b>\n\n👤 {name}\n📱 {phone}\n👥 {choice}\n🕒 {when}",
+    "accepted": "✅ <b>Your table is confirmed!</b>\n🕒 {when}\n👥 {choice}\n\nSee you at {name}. Can't make it? Tap the button below.",
+    "rejected": "Sorry, we're fully booked at:\n🕒 {when}\n\nPick another time with the button below 👇",
+    "reminder": "⏰ Reminder: your table at {name}\n🕒 {when}\n👥 {choice}\n\nSee you soon!",
+    "user_cancelled": "Booking cancelled. Tap 🍽 to book again."
+  },
+  "booking": {
+    "open": "10:00",
+    "close": "23:00",
+    "step_minutes": 60,
+    "days_ahead": 7,
+    "min_lead_minutes": 30
+  },
+  "token_env": "BOT_TOKEN",
+  "lang": "en"
+}

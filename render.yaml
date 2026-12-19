@@ -1,0 +1,23 @@
+# Render Blueprint: free demo of the learning-centre bot.
+# The free service sleeps after ~15 min without traffic; a new message wakes it (first reply takes up to a minute).
+# Its disk is wiped on every sleep/restart, so bookings and reminders do not survive: fine for a demo only.
+# No keep-awake ping on purpose: free services in one workspace share 750 h/month.
+# Secrets marked sync: false are typed in by you in the Render dashboard.
+services:
+  - type: web
+    name: bot-core-demo
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.6"
+      - key: BOT_CONFIG
+        value: configs/education.json
+      - key: EDU_BOT_TOKEN
+        sync: false
+      - key: ADMIN_CHAT_ID
+        sync: false

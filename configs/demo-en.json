@@ -1,0 +1,89 @@
+{
+  "name": "Demo Bistro",
+  "mode": "restaurant",
+  "admin_chat_id": 0,
+  "reminder_hours": 2,
+  "phone": "+1 212 555 0100",
+  "address": "123 Main Street, New York, NY",
+  "hours": "Daily 10:00 AM - 11:00 PM",
+  "location": [
+    40.7128,
+    -74.006
+  ],
+  "items": [
+    {
+      "name": "Margherita Pizza",
+      "price": "$14"
+    },
+    {
+      "name": "Grilled Salmon",
+      "price": "$24"
+    },
+    {
+      "name": "Caesar Salad",
+      "price": "$11"
+    },
+    {
+      "name": "Tiramisu",
+      "price": "$8"
+    }
+  ],
+  "texts": {
+    "ask_name": "Your name:",
+    "bad_name": "Please enter a valid name.",
+    "ask_phone": "Share your phone number (button below) or type it: +1 212 555 0123",
+    "btn_share_phone": "📱 Share number",
+    "bad_phone": "Invalid number. Example: +1 212 555 0123",
+    "bad_when": "Please pick a day with the buttons below 👇",
+    "btn_yes": "✅ Confirm",
+    "btn_no": "❌ Cancel",
+    "cancelled": "Cancelled.",
+    "welcome": "Hi! Welcome to {name}.\nBook a table, see the menu and find us here.",
+    "btn_book": "🍽 Book a table",
+    "btn_items": "📋 Menu",
+    "btn_address": "📍 Location",
+    "items_title": "📋 Menu",
+    "ask_choice": "How many guests? (type a number, e.g. 4)",
+    "bad_choice": "Enter a number from 1 to 50.",
+    "people_suffix": "guests",
+    "ask_when": "Which day? 👇",
+    "confirm": "<b>Please check:</b>\n\n👤 {name}\n📱 {phone}\n👥 {choice}\n🕒 {when}",
+    "sent": "✅ <b>Request sent!</b>\nWe'll confirm <b>right here in this chat</b>.",
+    "admin_new": "🆕 <b>New booking</b>\n\n👤 {name}\n📱 {phone}\n👥 {choice}\n🕒 {when}",
+    "accepted": "✅ <b>Your table is confirmed!</b>\n🕒 {when}\n👥 {choice}\n\nSee you at {name}. Can't make it? Tap the button below.",
+    "rejected": "Sorry, we're fully booked at:\n🕒 {when}\n\nPick another time with the button below 👇",
+    "reminder": "⏰ Reminder: your table at {name}\n🕒 {when}\n👥 {choice}\n\nSee you soon!",
+    "ask_time": "Pick a time:",
+    "btn_back": "⬅️ Another day",
+    "user_cancelled": "Booking cancelled. Tap 🍽 to book again.",
+    "btn_admin_ok": "✅ Confirm",
+    "btn_admin_other": "🔁 Other time",
+    "btn_rebook": "📅 Pick another time",
+    "btn_user_cancel": "❌ Cancel",
+    "btn_expired": "This button is no longer active",
+    "admin_mark_accepted": "✅ Confirmed",
+    "admin_mark_rejected": "🔁 Guest asked to pick another time",
+    "slot_gone": "That time is no longer available, pick another",
+    "too_many": "You already have pending requests. Please wait for our reply.",
+    "send_failed": "Sorry, a technical error. Please call us:",
+    "ask_extra": "Any special requests? (or type -)",
+    "book_intro": "🍽 <b>Book a table</b>\n4 quick questions.",
+    "book_intro_choice": "🍽 <b>{choice}</b>\n4 quick questions.",
+    "btn_all_items": "⬅️ Full menu",
+    "items_hint": "Tap an item for details 👇",
+    "phone_ok": "✅ Number received",
+    "admin_already": "Already handled",
+    "admin_guest_cancelled": "<b>cancelled</b> (by guest)"
+  },
+  "booking": {
+    "open": "10:00",
+    "close": "23:00",
+    "step_minutes": 60,
+    "days_ahead": 7,
+    "min_lead_minutes": 30
+  },
+  "token_env": "BOT_TOKEN",
+  "lang": "en",
+  "timezone": "America/New_York",
+  "phone_format": "intl"
+}

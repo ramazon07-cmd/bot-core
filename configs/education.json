@@ -1,0 +1,93 @@
+{
+  "name": "Namuna O'quv Markazi",
+  "mode": "education",
+  "admin_chat_id": -5479638248,
+  "reminder_hours": 3,
+  "phone": "+998 90 000 00 00",
+  "address": "Toshkent, Mirzo Ulug'bek tumani, Asaka ko'chasi 5",
+  "hours": "Dushanba - Shanba, 09:00 - 19:00 (yakshanba dam)",
+  "items": [
+    {
+      "name": "Ingliz tili (IELTS)",
+      "price": "600 000 so'm/oy",
+      "desc": "Du, Chor, Ju · 90 daqiqa · 12 yoshdan"
+    },
+    {
+      "name": "Matematika",
+      "price": "500 000 so'm/oy",
+      "desc": "Se, Pay, Sha · 90 daqiqa · 5-11 sinf"
+    },
+    {
+      "name": "Kimyo va biologiya",
+      "price": "550 000 so'm/oy",
+      "desc": "Abituriyentlar uchun · haftada 3 marta"
+    },
+    {
+      "name": "Robototexnika (bolalar)",
+      "price": "450 000 so'm/oy",
+      "desc": "7-12 yosh · haftada 2 marta"
+    }
+  ],
+  "texts": {
+    "ask_name": "1️⃣ O'quvchining ismi va familiyasi:",
+    "bad_name": "Iltimos, ismingizni to'g'ri yozing.",
+    "ask_phone": "3️⃣ Bog'lanish uchun telefon raqam (ota-ona yoki o'quvchi). Pastdagi tugmani bosing yoki yozing: +998 90 123 45 67",
+    "btn_share_phone": "📱 Raqamni yuborish",
+    "bad_phone": "Raqam noto'g'ri. Masalan: +998 90 123 45 67",
+    "bad_when": "Iltimos, pastdagi tugmalardan kunni tanlang 👇",
+    "btn_yes": "✅ Tasdiqlash",
+    "btn_no": "❌ Bekor qilish",
+    "cancelled": "Bekor qilindi.",
+    "welcome": "Assalomu alaykum! {name} botiga xush kelibsiz.\n\n🎁 Birinchi dars bepul. Bu yerda sinov darsiga yozilish, kurslar va manzil.",
+    "btn_book": "📝 Sinov darsiga yozilish",
+    "btn_items": "📚 Kurslar",
+    "btn_address": "📍 Manzil",
+    "items_title": "📚 Kurslarimiz",
+    "ask_choice": "Qaysi kursga yozilasiz?",
+    "bad_choice": "Iltimos, yuqoridagi tugmalardan kursni tanlang.",
+    "ask_when": "4️⃣ Sinov darsi uchun qaysi kun qulay? 👇",
+    "confirm": "<b>Ma'lumotlarni tekshiring:</b>\n\n👤 {name}\n🎓 {extra}\n📱 {phone}\n📚 {choice}\n🕒 {when}",
+    "sent": "✅ <b>Arizangiz yuborildi!</b>\n\nKeyingi qadamlar:\n1. Administrator arizani ko'rib chiqadi va <b>shu bot orqali</b> javob beradi.\n2. Tasdiqlangach, sizga xabar keladi.\n3. Darsdan oldin eslatma keladi.\n\n📎 Darsga daftar va ruchka olib keling.",
+    "admin_new": "🆕 <b>Sinov darsiga ariza</b>\n\n👤 {name}\n🎓 {extra}\n📱 {phone}\n📚 {choice}\n🕒 {when}",
+    "accepted": "✅ <b>Sinov darsingiz tasdiqlandi!</b>\n🕒 {when}\n📚 {choice}\n\n{name} sizni kutadi. Kela olmasangiz, pastdagi tugmani bosing.",
+    "rejected": "Kechirasiz, bu vaqt band:\n🕒 {when}\n\nPastdagi tugma orqali boshqa vaqtni tanlang 👇",
+    "reminder": "⏰ Eslatma: {name}da sinov darsingiz bor\n🕒 {when}\n📚 {choice}\n\nSizni kutamiz!",
+    "ask_time": "Soatni tanlang:",
+    "btn_back": "⬅️ Boshqa kun",
+    "ask_extra": "2️⃣ O'quvchining yoshi? Tugmani bosing yoki yozing (masalan: 6-sinf)",
+    "items_hint": "Batafsil ko'rish uchun kursni tanlang 👇",
+    "card_footer": "🎁 Birinchi sinov darsi bepul",
+    "btn_all_items": "⬅️ Barcha kurslar",
+    "book_intro": "📝 <b>Bepul sinov darsiga yozilish</b>\n4 ta savol, 1 daqiqa.",
+    "book_intro_choice": "📝 <b>{choice}</b> kursi bo'yicha bepul sinov darsiga yozilish\n4 ta savol, 1 daqiqa.",
+    "phone_ok": "✅ Raqam qabul qilindi",
+    "user_cancelled": "Sinov darsi bekor qilindi. Boshqa vaqtga yozilish uchun 📝 tugmasini bosing.",
+    "btn_admin_ok": "✅ Tasdiqlash",
+    "btn_admin_other": "🔁 Boshqa vaqt",
+    "btn_rebook": "📅 Boshqa vaqt tanlash",
+    "btn_user_cancel": "❌ Bekor qilish",
+    "btn_expired": "Bu tugma endi amal qilmaydi"
+  },
+  "booking": {
+    "open": "09:00",
+    "close": "19:00",
+    "step_minutes": 60,
+    "days_ahead": 7,
+    "min_lead_minutes": 60,
+    "closed_weekdays": [
+      6
+    ]
+  },
+  "token_env": "EDU_BOT_TOKEN",
+  "landmark": "Mo'ljal: Hamid Olimjon metrosi yonida",
+  "location": [
+    41.3184,
+    69.2953
+  ],
+  "extra_options": [
+    "5-8 yosh",
+    "9-12 yosh",
+    "13-16 yosh",
+    "17+ / abituriyent"
+  ]
+}

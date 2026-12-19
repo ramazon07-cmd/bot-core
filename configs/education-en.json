@@ -1,0 +1,101 @@
+{
+  "name": "Sample Learning Centre",
+  "mode": "education",
+  "admin_chat_id": -5479638248,
+  "reminder_hours": 3,
+  "phone": "+998 90 000 00 00",
+  "address": "5 Asaka Street, Mirzo Ulugbek district, Tashkent",
+  "hours": "Monday - Saturday, 09:00 - 19:00 (closed Sunday)",
+  "items": [
+    {
+      "name": "English (IELTS)",
+      "price": "600,000 UZS/month",
+      "desc": "Mon, Wed, Fri · 90 minutes · age 12+"
+    },
+    {
+      "name": "Mathematics",
+      "price": "500,000 UZS/month",
+      "desc": "Tue, Thu, Sat · 90 minutes · grades 5-11"
+    },
+    {
+      "name": "Chemistry and biology",
+      "price": "550,000 UZS/month",
+      "desc": "For university applicants · 3 times a week"
+    },
+    {
+      "name": "Robotics (kids)",
+      "price": "450,000 UZS/month",
+      "desc": "Ages 7-12 · 2 times a week"
+    }
+  ],
+  "texts": {
+    "bad_name": "Please enter a valid name.",
+    "btn_share_phone": "📱 Share number",
+    "bad_phone": "Invalid number. Example: +998 90 123 45 67",
+    "bad_when": "Please pick a day with the buttons below 👇",
+    "btn_yes": "✅ Confirm",
+    "btn_no": "❌ Cancel",
+    "cancelled": "Cancelled.",
+    "btn_address": "📍 Location",
+    "ask_time": "Pick a time:",
+    "btn_back": "⬅️ Another day",
+    "btn_admin_ok": "✅ Confirm",
+    "btn_admin_other": "🔁 Other time",
+    "btn_rebook": "📅 Pick another time",
+    "btn_user_cancel": "❌ Cancel",
+    "btn_expired": "This button is no longer active",
+    "admin_mark_accepted": "✅ Confirmed",
+    "admin_mark_rejected": "🔁 Guest asked to pick another time",
+    "slot_gone": "That time is no longer available, pick another",
+    "too_many": "You already have pending requests. Please wait for our reply.",
+    "send_failed": "Sorry, a technical error. Please call us:",
+    "phone_ok": "✅ Number received",
+    "admin_already": "Already handled",
+    "admin_guest_cancelled": "<b>cancelled</b> (by guest)",
+    "welcome": "Hello! Welcome to the {name} bot.\n\n🎁 Your first lesson is free. Sign up for a trial lesson, see courses and find us here.",
+    "btn_book": "📝 Book a trial lesson",
+    "btn_items": "📚 Courses",
+    "items_title": "📚 Our courses",
+    "ask_name": "1️⃣ Student's first and last name:",
+    "ask_extra": "2️⃣ Student's age? Tap a button or type it (e.g. grade 6)",
+    "ask_phone": "3️⃣ Contact phone (parent or student). Tap the button below or type it: +998 90 123 45 67",
+    "ask_choice": "Which course would you like?",
+    "bad_choice": "Please choose a course with the buttons above.",
+    "ask_when": "4️⃣ Which day suits you for the trial lesson? 👇",
+    "confirm": "<b>Please check your details:</b>\n\n👤 {name}\n🎓 {extra}\n📱 {phone}\n📚 {choice}\n🕒 {when}",
+    "sent": "✅ <b>Request sent!</b>\n\nNext steps:\n1. The administrator will review it and reply <b>in this bot</b>.\n2. You'll get a message once it's confirmed.\n3. You'll get a reminder before the lesson.\n\n📎 Bring a notebook and a pen.",
+    "admin_new": "🆕 <b>Trial lesson request</b>\n\n👤 {name}\n🎓 {extra}\n📱 {phone}\n📚 {choice}\n🕒 {when}",
+    "accepted": "✅ <b>Your trial lesson is confirmed!</b>\n🕒 {when}\n📚 {choice}\n\n{name} is expecting you. Can't make it? Tap the button below.",
+    "rejected": "Sorry, this time is taken:\n🕒 {when}\n\nPick another time with the button below 👇",
+    "reminder": "⏰ Reminder: you have a trial lesson at {name}\n🕒 {when}\n📚 {choice}\n\nSee you soon!",
+    "items_hint": "Tap a course for details 👇",
+    "card_footer": "🎁 First trial lesson is free",
+    "btn_all_items": "⬅️ All courses",
+    "book_intro": "📝 <b>Free trial lesson sign-up</b>\n4 questions, 1 minute.",
+    "book_intro_choice": "📝 Free trial lesson: <b>{choice}</b>\n4 questions, 1 minute.",
+    "user_cancelled": "Trial lesson cancelled. Tap 📝 to book another time."
+  },
+  "booking": {
+    "open": "09:00",
+    "close": "19:00",
+    "step_minutes": 60,
+    "days_ahead": 7,
+    "min_lead_minutes": 60,
+    "closed_weekdays": [
+      6
+    ]
+  },
+  "token_env": "EDU_BOT_TOKEN",
+  "landmark": "Landmark: next to Hamid Olimjon metro station",
+  "location": [
+    41.3184,
+    69.2953
+  ],
+  "extra_options": [
+    "5-8 years",
+    "9-12 years",
+    "13-16 years",
+    "17+ / applicant"
+  ],
+  "lang": "en"
+}
