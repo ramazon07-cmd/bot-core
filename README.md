@@ -51,6 +51,23 @@ Render'da bot polling emas, webhook orqali ishlaydi (`RENDER_EXTERNAL_URL` bo'ls
 - Uxlaganda disk tozalanadi: arizalar va eslatmalar yo'qoladi. Demoni bir o'tirishda ko'rsating.
 - Pullik mijoz uchun: Render'ning pullik rejasi va Turso baza (`rbis-peermentoring-bot/db.py` dagidek).
 
+## Xorijiy agentliklar uchun inglizcha demo
+
+`render.yaml` yana ikkita bepul servis ochadi. Ikkalasi xalqaro telefon raqamini qabul qiladi va Kiyev vaqtida ishlaydi.
+
+| Servis | Config | Token o'zgaruvchisi |
+|---|---|---|
+| `bot-core-demo-bistro` | `configs/demo-bistro-kyiv.json` (stol broni) | `DEMO_BISTRO_BOT_TOKEN` |
+| `bot-core-demo-school` | `configs/demo-school-kyiv.json` (sinov darsi) | `DEMO_SCHOOL_BOT_TOKEN` |
+
+Har biri uchun:
+1. @BotFather → /newbot → yangi bot va token.
+2. Admin guruh oching, botni qo'shing, guruhda `/id` yozing.
+3. Render'da shu servisga token va `ADMIN_CHAT_ID` ni kiriting.
+
+`restaurant-en.json` va `education-en.json` xorijga mos emas: ular faqat +998 raqamni qabul qiladi.
+Boshqa davlat uchun config'dan nusxa olib, `timezone`, manzil va narxlarni almashtiring.
+
 **Diqqat:** bitta token bilan bot faqat bitta joyda ishlaydi. Render'dagi botning tokeni bilan Mac'da
 `python3 bot.py` ishga tushirsangiz, webhook o'chadi va Render'dagi bot javob bermay qoladi. Render'ni
 qayta ishga tushirsangiz (Manual Deploy → Restart) webhook qaytadi.

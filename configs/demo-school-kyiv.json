@@ -1,0 +1,101 @@
+{
+  "name": "Demo Language School",
+  "mode": "education",
+  "admin_chat_id": 0,
+  "reminder_hours": 3,
+  "phone": "+380 44 000 00 01",
+  "address": "25 Velyka Vasylkivska Street, Kyiv",
+  "hours": "Monday - Saturday, 09:00 - 19:00 (closed Sunday)",
+  "items": [
+    {
+      "name": "General English",
+      "price": "3,200 UAH/month",
+      "desc": "Mon, Wed, Fri · 90 minutes · adults"
+    },
+    {
+      "name": "IELTS preparation",
+      "price": "4,000 UAH/month",
+      "desc": "Tue, Thu, Sat · 90 minutes · level B1+"
+    },
+    {
+      "name": "Speaking club",
+      "price": "1,600 UAH/month",
+      "desc": "Saturdays · 60 minutes · all levels"
+    },
+    {
+      "name": "English for kids",
+      "price": "2,800 UAH/month",
+      "desc": "Ages 7-12 · 2 times a week"
+    }
+  ],
+  "texts": {
+    "bad_name": "Please enter a valid name.",
+    "btn_share_phone": "📱 Share number",
+    "bad_phone": "Invalid number. Example: +380 44 123 45 67",
+    "bad_when": "Please pick a day with the buttons below 👇",
+    "btn_yes": "✅ Confirm",
+    "btn_no": "❌ Cancel",
+    "cancelled": "Cancelled.",
+    "btn_address": "📍 Location",
+    "ask_time": "Pick a time:",
+    "btn_back": "⬅️ Another day",
+    "btn_admin_ok": "✅ Confirm",
+    "btn_admin_other": "🔁 Other time",
+    "btn_rebook": "📅 Pick another time",
+    "btn_user_cancel": "❌ Cancel",
+    "btn_expired": "This button is no longer active",
+    "admin_mark_accepted": "✅ Confirmed",
+    "admin_mark_rejected": "🔁 Guest asked to pick another time",
+    "slot_gone": "That time is no longer available, pick another",
+    "too_many": "You already have pending requests. Please wait for our reply.",
+    "send_failed": "Sorry, a technical error. Please call us:",
+    "phone_ok": "✅ Number received",
+    "admin_already": "Already handled",
+    "admin_guest_cancelled": "<b>cancelled</b> (by guest)",
+    "welcome": "Hello! Welcome to the {name} bot.\n\n🎁 Your first lesson is free. Sign up for a trial lesson, see courses and find us here.",
+    "btn_book": "📝 Book a trial lesson",
+    "btn_items": "📚 Courses",
+    "items_title": "📚 Our courses",
+    "ask_name": "1️⃣ Student's first and last name:",
+    "ask_extra": "2️⃣ Student's age? Tap a button or type it",
+    "ask_phone": "3️⃣ Contact phone (parent or student). Tap the button below or type it: +380 44 123 45 67",
+    "ask_choice": "Which course would you like?",
+    "bad_choice": "Please choose a course with the buttons above.",
+    "ask_when": "4️⃣ Which day suits you for the trial lesson? 👇",
+    "confirm": "<b>Please check your details:</b>\n\n👤 {name}\n🎓 {extra}\n📱 {phone}\n📚 {choice}\n🕒 {when}",
+    "sent": "✅ <b>Request sent!</b>\n\nNext steps:\n1. The administrator will review it and reply <b>in this bot</b>.\n2. You'll get a message once it's confirmed.\n3. You'll get a reminder before the lesson.\n\n📎 Bring a notebook and a pen.",
+    "admin_new": "🆕 <b>Trial lesson request</b>\n\n👤 {name}\n🎓 {extra}\n📱 {phone}\n📚 {choice}\n🕒 {when}",
+    "accepted": "✅ <b>Your trial lesson is confirmed!</b>\n🕒 {when}\n📚 {choice}\n\n{name} is expecting you. Can't make it? Tap the button below.",
+    "rejected": "Sorry, this time is taken:\n🕒 {when}\n\nPick another time with the button below 👇",
+    "reminder": "⏰ Reminder: you have a trial lesson at {name}\n🕒 {when}\n📚 {choice}\n\nSee you soon!",
+    "items_hint": "Tap a course for details 👇",
+    "card_footer": "🎁 First trial lesson is free",
+    "btn_all_items": "⬅️ All courses",
+    "book_intro": "📝 <b>Free trial lesson sign-up</b>\n4 questions, 1 minute.",
+    "book_intro_choice": "📝 Free trial lesson: <b>{choice}</b>\n4 questions, 1 minute.",
+    "user_cancelled": "Trial lesson cancelled. Tap 📝 to book another time."
+  },
+  "booking": {
+    "open": "09:00",
+    "close": "19:00",
+    "step_minutes": 60,
+    "days_ahead": 7,
+    "min_lead_minutes": 60,
+    "closed_weekdays": [
+      6
+    ]
+  },
+  "token_env": "DEMO_SCHOOL_BOT_TOKEN",
+  "location": [
+    50.4365,
+    30.5167
+  ],
+  "extra_options": [
+    "7-12 years",
+    "13-17 years",
+    "Adult"
+  ],
+  "lang": "en",
+  "timezone": "Europe/Kyiv",
+  "phone_format": "intl"
+}
